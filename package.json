@@ -1,0 +1,39 @@
+{
+  "name": "plight",
+  "version": "1.0.0",
+  "description": "Pretty Lighthouse CLI tool with stunning box-style terminal output",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "plight": "src/index.js"
+  },
+  "files": ["src", "scripts", "LICENSE"],
+  "keywords": ["lighthouse", "cli", "performance", "web-vitals", "accessibility", "seo", "pretty-print", "terminal"],
+  "author": "12britz",
+  "license": "MIT",
+  "homepage": "https://github.com/12britz/plight#readme",
+  "bugs": {
+    "url": "https://github.com/12britz/plight/issues"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "setup": "node scripts/setup.js",
+    "postinstall": "node scripts/setup.js",
+    "prepublishOnly": "npm run setup"
+  },
+  "dependencies": {
+    "boxen": "^7.1.0",
+    "chalk": "^5.3.0",
+    "cli-table3": "^0.6.5",
+    "lighthouse": "^13.0.0",
+    "ora": "^8.0.0",
+    "yargs": "^17.7.2",
+    "chrome-launcher": "^1.1.2"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/12britz/plight"
+  }
+}
