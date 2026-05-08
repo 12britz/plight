@@ -29,10 +29,10 @@ A beautifully formatted Lighthouse CLI tool with stunning box-style terminal out
 
 ```bash
 # Install globally
-npm install -g plight
+npm install -g @12britz/plight
 
 # Or use without installing
-npx plight <url>
+npx @12britz/plight <url>
 ```
 
 **Requirements:** Node.js 22+, Chrome or Chromium installed.
